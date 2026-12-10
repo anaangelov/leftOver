@@ -2,7 +2,7 @@
 
 LeftOver is a mobile app for reserving surplus food from nearby shops and restaurants at a discount. This is a working demo for a university HCI project. It runs in the browser and looks like a phone app. All data is fake.
 
-Live demo: tbd
+Live demo: https://anaangelov.github.io/leftOver/
 
 ## How to run
 
