@@ -65,7 +65,7 @@ function OfferDetail({ offer, isFavorite, toggleFavorite, goTo, goBack }) {
           <CircleMarker
             center={[offer.lat, offer.lng]}
             radius={10}
-            pathOptions={{ color: "white", weight: 3, fillColor: "#2f7a4f", fillOpacity: 1 }}
+            pathOptions={{ color: "white", weight: 3, fillColor: "#8b2f5c", fillOpacity: 1 }}
           />
         </MapContainer>
 

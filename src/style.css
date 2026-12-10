@@ -1,6 +1,7 @@
 :root {
-  --green: #2f7a4f;
-  --green-dark: #24603e;
+  --brand: #8b2f5c;
+  --brand-dark: #6f2449;
+  --brand-light: #f4e6ed;
   --text: #1c1c1c;
   --text-light: #6b6b6b;
   --border: #e6e6e6;
@@ -47,30 +48,30 @@ button {
   padding: 14px;
   border: none;
   border-radius: 12px;
-  background: var(--green);
+  background: var(--brand);
   font-size: 15px;
   font-weight: 600;
   color: white;
 }
 
 .primary-button:active {
-  background: var(--green-dark);
+  background: var(--brand-dark);
 }
 
 .secondary-button {
   width: 100%;
   margin-top: 20px;
   padding: 14px;
-  border: 1.5px solid var(--green);
+  border: 1.5px solid var(--brand);
   border-radius: 12px;
   background: white;
   font-size: 15px;
   font-weight: 600;
-  color: var(--green);
+  color: var(--brand);
 }
 
 .secondary-button:active {
-  background: #e8f2ec;
+  background: var(--brand-light);
 }
 
 .icon-button {
@@ -93,12 +94,12 @@ button {
   background: none;
   font-size: inherit;
   font-weight: 600;
-  color: var(--green);
+  color: var(--brand);
   text-decoration: underline;
 }
 
 .link-button:active {
-  color: var(--green-dark);
+  color: var(--brand-dark);
 }
 
 /* Phone frame */
@@ -197,7 +198,7 @@ button {
 }
 
 .nav-tab.active {
-  color: var(--green);
+  color: var(--brand);
 }
 
 
@@ -214,7 +215,7 @@ button {
   margin: 0;
   font-size: 26px;
   font-weight: 700;
-  color: var(--green);
+  color: var(--brand);
 }
 
 .location {
@@ -265,7 +266,7 @@ button {
 .savings-badge {
   padding: 3px 8px;
   border-radius: 8px;
-  background: var(--green);
+  background: var(--brand);
   font-size: 12px;
   font-weight: 700;
   color: white;
@@ -457,8 +458,8 @@ button {
 }
 
 .filters-button.active {
-  border-color: var(--green);
-  color: var(--green);
+  border-color: var(--brand);
+  color: var(--brand);
 }
 
 .toggle {
@@ -485,7 +486,7 @@ button {
 
 .segmented button.active,
 .toggle button.active {
-  background: var(--green);
+  background: var(--brand);
   color: white;
 }
 
@@ -570,19 +571,19 @@ button {
 }
 
 .chip.active {
-  border-color: var(--green);
-  background: var(--green);
+  border-color: var(--brand);
+  background: var(--brand);
   color: white;
 }
 
 .chip.active:active {
-  background: var(--green-dark);
+  background: var(--brand-dark);
 }
 
 .slider {
   width: 100%;
   margin: 0;
-  accent-color: var(--green);
+  accent-color: var(--brand);
 }
 
 .slider-value {
@@ -674,7 +675,7 @@ button {
 
 .savings-text {
   font-weight: 600;
-  color: var(--green);
+  color: var(--brand);
 }
 
 .plain-button {
@@ -735,8 +736,8 @@ button {
 }
 
 .pin.active span {
-  border-color: var(--green);
-  background: var(--green);
+  border-color: var(--brand);
+  background: var(--brand);
   color: white;
 }
 
@@ -783,11 +784,11 @@ button {
 }
 
 .round-button.heart.active {
-  color: var(--green);
+  color: var(--brand);
 }
 
 .round-button.heart.active .icon {
-  fill: var(--green);
+  fill: var(--brand);
 }
 
 .detail-body {
@@ -837,9 +838,9 @@ button {
   gap: 2px;
   padding: 14px;
   border-radius: 14px;
-  background: #e8f2ec;
+  background: var(--brand-light);
   font-size: 14px;
-  color: var(--green-dark);
+  color: var(--brand-dark);
 }
 
 .qr {
@@ -892,7 +893,7 @@ button {
 }
 
 .order-card.current {
-  border: 2px solid var(--green);
+  border: 2px solid var(--brand);
 }
 
 .order-card.current .box-row {
@@ -906,7 +907,7 @@ button {
 .ready {
   font-size: 13px;
   font-weight: 600;
-  color: var(--green);
+  color: var(--brand);
 }
 
 .link-text {
@@ -915,7 +916,7 @@ button {
   font-size: 14px;
   font-weight: 600;
   text-decoration: underline;
-  color: var(--green);
+  color: var(--brand);
 }
 
 /* Profile */
@@ -987,7 +988,7 @@ button {
 }
 
 .switch:checked {
-  background: var(--green);
+  background: var(--brand);
 }
 
 .switch:checked::after {
@@ -1009,8 +1010,8 @@ button {
   height: 72px;
   margin: 0 auto 16px;
   border-radius: 50%;
-  background: #e8f2ec;
-  color: var(--green);
+  background: var(--brand-light);
+  color: var(--brand);
 }
 
 .empty-state h2 {
