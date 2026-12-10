@@ -5,6 +5,8 @@
   --text-light: #6b6b6b;
   --border: #e6e6e6;
   --page-bg: #eef0ef;
+  --app-bg: #f4f5f3;
+  --shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
 }
 
 * {
@@ -76,7 +78,8 @@ button {
   padding: 8px;
   border: none;
   border-radius: 50%;
-  background: #f3f3f3;
+  background: white;
+  box-shadow: var(--shadow);
   color: var(--text);
 }
 
@@ -100,14 +103,20 @@ button {
 
 /* Phone frame */
 
+#root {
+  width: 100%;
+  min-width: 0;
+}
+
 .phone {
   position: relative;
   width: 390px;
+  margin: 0 auto;
   height: 844px;
   max-height: calc(100vh - 48px);
   display: flex;
   flex-direction: column;
-  background: white;
+  background: var(--app-bg);
   border-radius: 32px;
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
   overflow: hidden;
@@ -235,8 +244,9 @@ button {
 }
 
 .grid-card {
-  border: 1px solid var(--border);
+  border: none;
   border-radius: 14px;
+  box-shadow: var(--shadow);
   overflow: hidden;
 }
 
@@ -320,8 +330,9 @@ button {
   display: flex;
   gap: 12px;
   padding: 10px;
-  border: 1px solid var(--border);
+  border: none;
   border-radius: 14px;
+  box-shadow: var(--shadow);
 }
 
 .offer-card-photo {
@@ -375,8 +386,9 @@ button {
   gap: 8px;
   margin-top: 16px;
   padding: 12px 14px;
-  border: 1px solid var(--border);
   border-radius: 12px;
+  background: white;
+  box-shadow: var(--shadow);
   color: var(--text-light);
 }
 
@@ -399,7 +411,7 @@ button {
   margin-top: 12px;
   padding: 4px;
   border-radius: 12px;
-  background: #f3f3f3;
+  background: #e8eae6;
 }
 
 .segmented button {
@@ -453,7 +465,7 @@ button {
   display: flex;
   padding: 3px;
   border-radius: 10px;
-  background: #f3f3f3;
+  background: #e8eae6;
 }
 
 .toggle button {
@@ -520,7 +532,7 @@ button {
   gap: 10px;
   margin-top: auto;
   padding: 16px 0 4px;
-  background: white;
+  background: var(--app-bg);
 }
 
 .footer .secondary-button {
@@ -639,8 +651,9 @@ button {
 
 .box {
   padding: 14px;
-  border: 1px solid var(--border);
   border-radius: 14px;
+  background: white;
+  box-shadow: var(--shadow);
 }
 
 .box-row {
@@ -873,8 +886,9 @@ button {
 .order-card {
   width: 100%;
   padding: 14px;
-  border: 1px solid var(--border);
+  border: none;
   border-radius: 14px;
+  box-shadow: var(--shadow);
 }
 
 .order-card.current {
@@ -886,7 +900,6 @@ button {
 }
 
 .order-card.past {
-  background: #f7f7f7;
   color: var(--text-light);
 }
 
@@ -909,6 +922,10 @@ button {
 
 .menu {
   margin-top: 12px;
+  padding: 0 14px;
+  border-radius: 14px;
+  background: white;
+  box-shadow: var(--shadow);
 }
 
 .menu-row {
@@ -920,6 +937,10 @@ button {
   border: none;
   border-bottom: 1px solid var(--border);
   font-size: 15px;
+}
+
+.menu-row:last-child {
+  border-bottom: none;
 }
 
 .menu-row .icon {
