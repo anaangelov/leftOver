@@ -46,7 +46,7 @@ export const defaultOffers = [
     distance: 0.45,
     lat: 41.1085,
     lng: 29.0265,
-    photo: "",
+    photo: "images/wrap.jpg",
     left: 3,
   },
   {
@@ -68,7 +68,7 @@ export const defaultOffers = [
     distance: 0.3,
     lat: 41.1035,
     lng: 29.0275,
-    photo: "",
+    photo: "images/simit.jpg",
     left: 5,
   },
   {
@@ -87,7 +87,7 @@ export const defaultOffers = [
     distance: 0.6,
     lat: 41.1095,
     lng: 29.0205,
-    photo: "",
+    photo: "images/fruit.jpg",
     left: 2,
   },
   {
@@ -109,7 +109,7 @@ export const defaultOffers = [
     distance: 0.7,
     lat: 41.1015,
     lng: 29.0195,
-    photo: "",
+    photo: "images/burger.jpg",
     left: 1,
   },
   {
@@ -128,7 +128,7 @@ export const defaultOffers = [
     distance: 0.8,
     lat: 41.1005,
     lng: 29.0315,
-    photo: "",
+    photo: "images/falafel.jpg",
     left: 4,
   },
   {
@@ -147,7 +147,7 @@ export const defaultOffers = [
     distance: 0.5,
     lat: 41.1075,
     lng: 29.0305,
-    photo: "",
+    photo: "images/baklava.jpg",
     left: 2,
   },
   {
@@ -169,7 +169,7 @@ export const defaultOffers = [
     distance: 1.4,
     lat: 41.1165,
     lng: 29.0245,
-    photo: "",
+    photo: "images/peppers.jpg",
     left: 3,
   },
   {
@@ -191,7 +191,7 @@ export const defaultOffers = [
     distance: 2.2,
     lat: 41.0905,
     lng: 29.0185,
-    photo: "",
+    photo: "images/bakery.jpg",
     left: 6,
   },
 ];

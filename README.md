@@ -12,3 +12,15 @@ npm run dev
 ```
 
 Then open the link that `npm run dev` prints.
+
+## Photos
+
+Food photos are free photos from [Unsplash](https://unsplash.com):
+[chicken wrap](https://unsplash.com/photos/Spp1G283dow),
+[simit](https://unsplash.com/photos/8PV0DwdS4nU),
+[fruit basket](https://unsplash.com/photos/2ZgflmYgK_E),
+[burger](https://unsplash.com/photos/60WT-38Mrwo),
+[falafel](https://unsplash.com/photos/pQnsKWk5ljQ),
+[baklava](https://unsplash.com/photos/MC63Y6DG7wU),
+[stuffed peppers](https://unsplash.com/photos/myfDbaJr6vA),
+[croissants](https://unsplash.com/photos/0UXMMXXupL0).
