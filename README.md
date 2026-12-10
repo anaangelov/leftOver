@@ -6,6 +6,9 @@ Live demo: tbd
 
 ## How to run
 
+Note: This app requires Node.js v20.12.0 or higher. Please make sure it is installed beforehand. 
+
+
 ```
 npm install
 npm run dev
