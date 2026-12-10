@@ -6,7 +6,7 @@ Live demo: https://anaangelov.github.io/leftOver/
 
 ## How to run
 
-Note: This app requires Node.js v20.12.0 or higher. Please make sure it is installed beforehand. 
+Note: This app requires [Node.js] (https://nodejs.org/fr/download) v20.12.0 or higher. Please make sure it is installed beforehand. 
 
 
 ```
